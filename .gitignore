@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (large binary data - keep local)
+classification_dataset/
+object_detection_Dataset/
+
+# Trained model weights & logs
+models/*.keras
+models/*.h5
+models/*.pt
+runs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

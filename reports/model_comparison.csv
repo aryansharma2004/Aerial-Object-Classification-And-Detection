@@ -1,0 +1,4 @@
+model_name,val_accuracy,test_accuracy,test_precision,test_recall,test_f1,val_test_gap,training_time_sec
+MobileNetV2,0.9661,0.9721,0.9583,0.9787,0.9684,0.006,318.6
+EfficientNetB0,0.9751,0.9721,0.9889,0.9468,0.9674,0.003,562.4
+CustomCNN,0.8054,0.8186,0.8235,0.7447,0.7821,0.0132,1033.4
